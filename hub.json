@@ -2,7 +2,7 @@
   "schema_version": "1.0",
 
   "_updated_note": "IMPORTANT: Update this timestamp whenever hub.json content is modified.",
-  "updated": "2026-09-03 23:00:00",
+  "updated": "2026-09-11 08:00:00",
 
   "broadcast": {
     "_enabled_note": "Allowed values: true, false. Set true to enable this broadcast and false to disable it.",
@@ -21,21 +21,21 @@
   "notices": [
     {
       "id": "N20260903001",
-      "date": "2026-09-03",
+      "date": "2026-09-11",
       "level": "important",
       "title": "Welcome to the sckit Community",
       "message": "sckit Hub is now available for announcements, community access, and resource sharing."
     },
     {
       "id": "N20260903002",
-      "date": "2026-09-03",
+      "date": "2026-09-11",
       "level": "info",
-      "title": "sckit v1.8.1",
+      "title": "sckit v1.1.1",
       "message": "The current sckit release includes Make, Kit, Test, and Hub modules."
     },
     {
       "id": "N20260903003",
-      "date": "2026-09-03",
+      "date": "2026-09-11",
       "level": "info",
       "title": "Community development",
       "message": "sckit community resources and user communication channels are under development."
