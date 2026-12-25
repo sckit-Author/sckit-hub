@@ -12,11 +12,11 @@
     "_expires_note": "IMPORTANT: Update the expiration date for every new broadcast. Format: YYYY-MM-DD.",
 
     "enabled": true,
-    "id": "B20260904003",
+    "id": "B20261004004",
     "level": "important",
     "message": "Welcome to use the sckit tools.....",
     "mode": "always",
-    "expires": "2026-09-30"
+    "expires": "2026-12-30"
   },
   "notices": [
     {
